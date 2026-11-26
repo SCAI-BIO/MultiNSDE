@@ -2,7 +2,7 @@
 
 ## Description
 
-This repository contains the official implementation of **MultiNSDEs**. Full details of the approach can be found in thee [paper](https://doi.org/10.1016/j.jbi.2026.105130) published in the *Journal of Biomedical Informatics*. 
+This repository contains the official implementation of **MultiNSDEs**. Full details of the approach can be found in the [paper](https://doi.org/10.1016/j.jbi.2026.105130) published in the *Journal of Biomedical Informatics*. 
 
 --------
 
@@ -29,11 +29,11 @@ $ conda activate SDGAD
 
 ## Data
 
-The datasets used in the paper are not included in this repository and must be obtained independently from their respective data providers:
+The datasets used in the paper are not included in this repository and must be obtained independently from their respective data providers through the following portals or data request forms:
 
 - [A4](https://www.a4studydata.org/)
-- [PRO-ACT](https://ncri1.partners.org/ProACT/Home/Index)
-- [DATATOP](https://c-path.org/)
+- [PRO-ACT](https://ncri1.partners.org/ProACT/Document/DisplayLatest/9)
+- [DATATOP](https://www.ninds.nih.gov/sites/default/files/migrate-documents/sig_form_revised_508c.pdf)
 
 Access to these datasets is subject to the respective data providers' access requirements and data use agreements.
 
