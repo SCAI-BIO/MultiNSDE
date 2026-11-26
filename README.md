@@ -2,7 +2,7 @@
 
 ## Description
 
-This repository contains the official implementation of **MultiNSDEs**. Full details of the approach are on the [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6909270). 
+This repository contains the official implementation of **MultiNSDEs**. Full details of the approach can be found in thee [paper](https://doi.org/10.1016/j.jbi.2026.105130) published in the *Journal of Biomedical Informatics*. 
 
 --------
 
@@ -29,7 +29,15 @@ $ conda activate SDGAD
 
 ## Data
 
-Please download one of the datasets used in the paper, and preprocess it as described in the supplemental material. It is recommended to organize your data into three separate sets:
+The datasets used in the paper are not included in this repository and must be obtained independently from their respective data providers:
+
+- [A4](https://www.a4studydata.org/)
+- [PRO-ACT](https://ncri1.partners.org/ProACT/Home/Index)
+- [DATATOP](https://c-path.org/)
+
+Access to these datasets is subject to the respective data providers' access requirements and data use agreements.
+
+Once access has been obtained, please preprocess the selected dataset as described in the supplementary material of the paper. It is recommended to organize the preprocessed data into three separate sets:
 
 1. **Prognosis model data**  
    Data used for training and evaluating the prognosis models.
@@ -73,6 +81,22 @@ We provide an example showing how to run our model for each dataset, both for th
 
 To train the model, simply run the `train.sh` script, the model will be trained and validated automatically. If you want to run the model in **extrapolation mode**, just change the `extrapolation` parameter to 1 in the `config1.sh` file and run the `train1.sh` script again, or use directly the `train2.sh`.
 
+--------
+## Citation
+
+If you use MultiNSDEs or any part of this repository in your research,
+please cite the following [paper](https://doi.org/10.1016/j.jbi.2026.105130):
+
+```bibtex
+@article{valderrama2026multinsde,
+  title   = {{MultiNSDE}: treatment-aware neural {SDEs} for generative modeling of real and counterfactual patient trajectories},
+  author  = {Valderrama, Diego and Fourtoy, Achille and Mähler, India and Gerken, Annika and Stodtmann, Sven and Fröhlich, Holger},
+  journal = {Journal of Biomedical Informatics},
+  pages   = {105130},
+  year    = {2026},
+  doi     = {10.1016/j.jbi.2026.105130}
+}
+```
 
 --------
 
