@@ -84,8 +84,7 @@ To train the model, simply run the `train.sh` script, the model will be trained 
 --------
 ## Citation
 
-If you use MultiNSDEs or any part of this repository in your research,
-please cite the following [paper](https://doi.org/10.1016/j.jbi.2026.105130):
+If you use MultiNSDEs or any part of this repository in your research, please cite our [paper](https://doi.org/10.1016/j.jbi.2026.105130):
 
 ```bibtex
 @article{valderrama2026multinsde,
