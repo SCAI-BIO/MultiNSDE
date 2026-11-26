@@ -77,9 +77,16 @@ The **MultiNODEs** folder contains an adapted version of the official [code](htt
 
 ### Bash scripts
 
-We provide an example showing how to run our model for each dataset, both for the prognosis model and the causal inference approach. For details on the parameters used for each model, please refer to the `configx.sh` file inside each `bas_script/MultiNSDEs/dataset` folder.
+We provide example scripts for running MultiNSDEs on each dataset, both for prognosis and causal inference. The scripts and their corresponding configuration files are located in the `bash_script/MultiNSDEs/dataset` folders.
 
-To train the model, simply run the `train.sh` script, the model will be trained and validated automatically. If you want to run the model in **extrapolation mode**, just change the `extrapolation` parameter to 1 in the `config1.sh` file and run the `train1.sh` script again, or use directly the `train2.sh`.
+For the prognosis approach, two training configurations are provided:
+
+- `train1.sh`: trains and validates the model using the standard configuration defined in `config1.sh`.
+- `train2.sh`: trains and validates the model in **extrapolation mode**.
+
+Alternatively, extrapolation mode can be enabled by setting the `extrapolation` parameter to 1 in `config1.sh` and running `train1.sh`.
+
+For details on the model parameters and training settings, please refer to the corresponding `config.sh` files.
 
 --------
 ## Citation
